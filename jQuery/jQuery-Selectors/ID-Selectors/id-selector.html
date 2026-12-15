@@ -7,9 +7,14 @@
 </head>
 <body>
   <h2>jQuery ID Selector</h2>
-  <h3 id="heading">Heading Target</h3><button id="btn" type="button">Highlight ID</button>
+  <h3 id="heading">Heading Target</h3>
+  <button id="btn" type="button">Highlight ID</button>
   <script>
-    $(function () { $("#btn").click(function () { $("#heading").css("color", "crimson"); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#heading").css("color", "crimson");
+      });
+    });
   </script>
 </body>
 </html>

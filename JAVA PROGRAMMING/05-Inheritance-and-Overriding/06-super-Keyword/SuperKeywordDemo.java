@@ -2,12 +2,21 @@
 public class SuperKeywordDemo {
     static class Vehicle {
         String type;
-        Vehicle(String type) { this.type = type; }
-        void start() { System.out.println(type + " engine started"); }
+
+        Vehicle(String type) {
+            this.type = type;
+        }
+
+        void start() {
+            System.out.println(type + " engine started");
+        }
     }
 
     static class Bike extends Vehicle {
-        Bike(String type) { super(type); }
+        Bike(String type) {
+            super(type);
+        }
+
         @Override
         void start() {
             super.start();

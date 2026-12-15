@@ -11,7 +11,9 @@ public class InterThreadCommDemo {
         }
 
         synchronized String consume() throws InterruptedException {
-            while (!ready) { wait(); }
+            while (!ready) {
+                wait();
+            }
             return message;
         }
     }
@@ -19,7 +21,10 @@ public class InterThreadCommDemo {
     public static void main(String[] args) throws InterruptedException {
         MessageBox box = new MessageBox();
         Thread consumer = new Thread(() -> {
-            try { System.out.println("Consumed: " + box.consume()); } catch (InterruptedException ignored) {}
+            try {
+                System.out.println("Consumed: " + box.consume());
+            } catch (InterruptedException ignored) {
+            }
         });
         Thread producer = new Thread(() -> box.produce("Lab Marks Ready"));
 

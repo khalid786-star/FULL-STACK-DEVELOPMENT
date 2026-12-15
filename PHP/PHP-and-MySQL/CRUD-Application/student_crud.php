@@ -30,7 +30,10 @@ function deleteStudentRecord($conn, $id) {
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>PHP MySQL CRUD Application</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>PHP MySQL CRUD Application</title>
+</head>
 <body>
   <h2>Student CRUD Operations (MySQLi Prepared Statements)</h2>
   <ul>

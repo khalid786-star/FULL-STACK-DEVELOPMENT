@@ -1,11 +1,23 @@
 // Purpose: Implement multiple interfaces in one Java class cleanly.
 public class ImplementingInterfacesDemo {
-    interface Academic { int academicScore(); }
-    interface Sports { int sportsScore(); }
+    interface Academic {
+        int academicScore();
+    }
+
+    interface Sports {
+        int sportsScore();
+    }
 
     static class StudentResult implements Academic, Sports {
-        @Override public int academicScore() { return 84; }
-        @Override public int sportsScore() { return 10; }
+        @Override
+        public int academicScore() {
+            return 84;
+        }
+
+        @Override
+        public int sportsScore() {
+            return 10;
+        }
     }
 
     public static void main(String[] args) {

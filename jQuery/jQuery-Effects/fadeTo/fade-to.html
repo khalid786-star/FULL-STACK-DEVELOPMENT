@@ -7,9 +7,16 @@
 </head>
 <body>
   <h2>jQuery fadeTo Effect</h2>
-  <button id="btn" type="button">Fade to 50%</button><div id="box" style="padding:12px;background:#bbf7d0;">Opacity Box</div>
+  <button id="btn" type="button">Fade to 50%</button>
+  <div id="box" style="padding: 12px; background: #bbf7d0;">
+    Opacity Box
+  </div>
   <script>
-    $(function () { $("#btn").click(function () { $("#box").fadeTo(400, 0.5); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#box").fadeTo(400, 0.5);
+      });
+    });
   </script>
 </body>
 </html>

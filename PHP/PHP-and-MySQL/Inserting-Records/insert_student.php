@@ -11,7 +11,10 @@ function insertStudent($conn, $name, $branch) {
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>PHP MySQL Insert Record</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>PHP MySQL Insert Record</title>
+</head>
 <body>
   <h2>Inserting Student Record (Prepared Statement)</h2>
   <p>Uses <code>mysqli_prepare()</code> with bound parameters <code>('ss', $name, $branch)</code> to safely insert new rows.</p>

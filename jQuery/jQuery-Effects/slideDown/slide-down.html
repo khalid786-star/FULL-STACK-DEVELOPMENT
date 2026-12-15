@@ -7,9 +7,16 @@
 </head>
 <body>
   <h2>jQuery slideDown Effect</h2>
-  <button id="btn" type="button">Slide Down</button><div id="panel" style="display:none;padding:12px;background:#e0e7ff;">Slid Down Panel</div>
+  <button id="btn" type="button">Slide Down</button>
+  <div id="panel" style="display: none; padding: 12px; background: #e0e7ff;">
+    Slid Down Panel
+  </div>
   <script>
-    $(function () { $("#btn").click(function () { $("#panel").slideDown(); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#panel").slideDown();
+      });
+    });
   </script>
 </body>
 </html>

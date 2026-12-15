@@ -11,7 +11,10 @@ function deleteStudent($conn, $rollNo) {
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>PHP MySQL Delete Record</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>PHP MySQL Delete Record</title>
+</head>
 <body>
   <h2>Deleting Student Record (Prepared Statement)</h2>
   <p>Uses <code>mysqli_prepare()</code> with <code>DELETE FROM students WHERE roll_no = ?</code>.</p>

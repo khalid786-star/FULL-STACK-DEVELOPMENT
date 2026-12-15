@@ -6,9 +6,15 @@ public class AbstractClassDemo {
 
     static class Circle extends Shape {
         double radius;
-        Circle(double r) { this.radius = r; }
+
+        Circle(double r) {
+            this.radius = r;
+        }
+
         @Override
-        double area() { return Math.round(Math.PI * radius * radius * 100.0) / 100.0; }
+        double area() {
+            return Math.round(Math.PI * radius * radius * 100.0) / 100.0;
+        }
     }
 
     public static void main(String[] args) {

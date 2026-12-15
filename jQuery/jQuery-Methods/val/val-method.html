@@ -7,9 +7,15 @@
 </head>
 <body>
   <h2>jQuery val() Method</h2>
-  <input id="inp" type="text" value="Diploma"> <button id="btn" type="button">Read Value</button><p id="out"></p>
+  <input id="inp" type="text" value="Diploma">
+  <button id="btn" type="button">Read Value</button>
+  <p id="out"></p>
   <script>
-    $(function () { $("#btn").click(function () { $("#out").text("Input value: " + $("#inp").val()); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#out").text("Input value: " + $("#inp").val());
+      });
+    });
   </script>
 </body>
 </html>

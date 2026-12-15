@@ -2,7 +2,10 @@
 public class ThreadStatesDemo {
     public static void main(String[] args) throws InterruptedException {
         Thread sleeper = new Thread(() -> {
-            try { Thread.sleep(60); } catch (InterruptedException ignored) {}
+            try {
+                Thread.sleep(60);
+            } catch (InterruptedException ignored) {
+            }
         });
         System.out.println("=== Thread States ===");
         sleeper.start();

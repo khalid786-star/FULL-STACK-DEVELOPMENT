@@ -9,10 +9,14 @@ public class FileHandlingProgramDemo {
         File src = File.createTempFile("copy_src_", ".txt");
         File dst = File.createTempFile("copy_dst_", ".txt");
         try {
-            try (FileWriter w = new FileWriter(src)) { w.write("Java Copy Lab"); }
+            try (FileWriter w = new FileWriter(src)) {
+                w.write("Java Copy Lab");
+            }
             try (FileReader r = new FileReader(src); FileWriter w = new FileWriter(dst)) {
                 int c;
-                while ((c = r.read()) != -1) { w.write(c); }
+                while ((c = r.read()) != -1) {
+                    w.write(c);
+                }
             }
             System.out.println("=== File Handling Copy Program ===");
             System.out.println("Source size: " + src.length() + " B | Destination size: " + dst.length() + " B");

@@ -12,9 +12,14 @@ public class ConditionalStatementsDemo {
         }
 
         switch (day) {
-            case 1: System.out.println("Day 1: Monday"); break;
-            case 2: System.out.println("Day 2: Tuesday"); break;
-            default: System.out.println("Other day");
+            case 1:
+                System.out.println("Day 1: Monday");
+                break;
+            case 2:
+                System.out.println("Day 2: Tuesday");
+                break;
+            default:
+                System.out.println("Other day");
         }
     }
 }

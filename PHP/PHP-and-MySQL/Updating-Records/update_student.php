@@ -11,7 +11,10 @@ function updateStudentBranch($conn, $rollNo, $branch) {
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>PHP MySQL Update Record</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>PHP MySQL Update Record</title>
+</head>
 <body>
   <h2>Updating Student Record (Prepared Statement)</h2>
   <p>Uses <code>mysqli_prepare()</code> with <code>UPDATE students SET branch = ? WHERE roll_no = ?</code>.</p>

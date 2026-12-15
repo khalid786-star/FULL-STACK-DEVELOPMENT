@@ -7,9 +7,15 @@
 </head>
 <body>
   <h2>jQuery Element Selector</h2>
-  <p>First paragraph</p><p>Second paragraph</p><button id="btn" type="button">Style All P</button>
+  <p>First paragraph</p>
+  <p>Second paragraph</p>
+  <button id="btn" type="button">Style All P</button>
   <script>
-    $(function () { $("#btn").click(function () { $("p").css("font-weight", "bold"); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("p").css("font-weight", "bold");
+      });
+    });
   </script>
 </body>
 </html>

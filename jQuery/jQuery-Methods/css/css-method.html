@@ -7,9 +7,18 @@
 </head>
 <body>
   <h2>jQuery css() Method</h2>
-  <p id="para">Style me with jQuery</p><button id="btn" type="button">Apply CSS</button>
+  <p id="para">Style me with jQuery</p>
+  <button id="btn" type="button">Apply CSS</button>
   <script>
-    $(function () { $("#btn").click(function () { $("#para").css({ color: "white", backgroundColor: "#1d4ed8", padding: "8px" }); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#para").css({
+          color: "white",
+          backgroundColor: "#1d4ed8",
+          padding: "8px"
+        });
+      });
+    });
   </script>
 </body>
 </html>

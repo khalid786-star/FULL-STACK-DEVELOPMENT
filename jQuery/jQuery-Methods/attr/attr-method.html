@@ -7,9 +7,14 @@
 </head>
 <body>
   <h2>jQuery attr() Method</h2>
-  <a id="link" href="https://example.com">Sample Link</a> <button id="btn" type="button">Change Link</button>
+  <a id="link" href="https://example.com">Sample Link</a>
+  <button id="btn" type="button">Change Link</button>
   <script>
-    $(function () { $("#btn").click(function () { $("#link").attr("href", "https://developer.mozilla.org").text("MDN Docs"); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#link").attr("href", "https://developer.mozilla.org").text("MDN Docs");
+      });
+    });
   </script>
 </body>
 </html>

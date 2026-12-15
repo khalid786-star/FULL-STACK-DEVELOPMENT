@@ -19,7 +19,10 @@ $sampleRows = [
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>PHP MySQL Retrieve Records</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>PHP MySQL Retrieve Records</title>
+</head>
 <body>
   <h2>Retrieved Student Records</h2>
   <table border="1" cellpadding="6" cellspacing="0">

@@ -1,12 +1,16 @@
 // Purpose: Override a parent method in a child class for runtime polymorphism.
 public class MethodOverridingDemo {
     static class Bank {
-        double interestRate() { return 4.0; }
+        double interestRate() {
+            return 4.0;
+        }
     }
 
     static class SBI extends Bank {
         @Override
-        double interestRate() { return 6.5; }
+        double interestRate() {
+            return 6.5;
+        }
     }
 
     public static void main(String[] args) {

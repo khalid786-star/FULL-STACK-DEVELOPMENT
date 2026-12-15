@@ -7,9 +7,16 @@
 </head>
 <body>
   <h2>jQuery fadeToggle Effect</h2>
-  <button id="btn" type="button">Fade Toggle</button><div id="box" style="padding:12px;background:#fde68a;">Toggle Opacity Box</div>
+  <button id="btn" type="button">Fade Toggle</button>
+  <div id="box" style="padding: 12px; background: #fde68a;">
+    Toggle Opacity Box
+  </div>
   <script>
-    $(function () { $("#btn").click(function () { $("#box").fadeToggle(400); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#box").fadeToggle(400);
+      });
+    });
   </script>
 </body>
 </html>

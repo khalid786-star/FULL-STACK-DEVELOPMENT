@@ -7,9 +7,14 @@
 </head>
 <body>
   <h2>jQuery hide Effect</h2>
-  <button id="btn" type="button">Hide Text</button><p id="msg">Click button to hide this line.</p>
+  <button id="btn" type="button">Hide Text</button>
+  <p id="msg">Click button to hide this line.</p>
   <script>
-    $(function () { $("#btn").click(function () { $("#msg").hide(); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#msg").hide();
+      });
+    });
   </script>
 </body>
 </html>

@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>HTML + PHP Form</title></head>
+<head>
+  <meta charset=\"UTF-8\">
+  <title>HTML + PHP Form</title>
+</head>
 <body>
   <form method="post" action="">
     Name: <input type="text" name="name" required>

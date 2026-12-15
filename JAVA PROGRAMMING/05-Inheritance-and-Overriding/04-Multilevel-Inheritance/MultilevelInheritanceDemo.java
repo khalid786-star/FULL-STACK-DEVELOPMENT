@@ -1,15 +1,21 @@
 // Purpose: Demonstrate multilevel inheritance across three classes.
 public class MultilevelInheritanceDemo {
     static class Grandparent {
-        void showInstitute() { System.out.println("Institute: Polytechnic College"); }
+        void showInstitute() {
+            System.out.println("Institute: Polytechnic College");
+        }
     }
 
     static class Parent extends Grandparent {
-        void showDept() { System.out.println("Department: CSE"); }
+        void showDept() {
+            System.out.println("Department: CSE");
+        }
     }
 
     static class Child extends Parent {
-        void showStudent() { System.out.println("Student: Rahul"); }
+        void showStudent() {
+            System.out.println("Student: Rahul");
+        }
     }
 
     public static void main(String[] args) {

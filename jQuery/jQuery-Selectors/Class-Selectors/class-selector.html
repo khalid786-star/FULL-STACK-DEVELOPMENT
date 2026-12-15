@@ -7,9 +7,15 @@
 </head>
 <body>
   <h2>jQuery Class Selector</h2>
-  <p class="item">Item 1</p><p class="item">Item 2</p><button id="btn" type="button">Highlight Class</button>
+  <p class="item">Item 1</p>
+  <p class="item">Item 2</p>
+  <button id="btn" type="button">Highlight Class</button>
   <script>
-    $(function () { $("#btn").click(function () { $(".item").css("color", "green"); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $(".item").css("color", "green");
+      });
+    });
   </script>
 </body>
 </html>

@@ -7,9 +7,14 @@
 </head>
 <body>
   <h2>jQuery Keyboard Event</h2>
-  <input id="keyInput" type="text" placeholder="Press any key"><p id="keyOut"></p>
+  <input id="keyInput" type="text" placeholder="Press any key">
+  <p id="keyOut"></p>
   <script>
-    $(function () { $("#keyInput").keyup(function () { $("#keyOut").text("Length: " + $(this).val().length); }); });
+    $(function () {
+      $("#keyInput").keyup(function () {
+        $("#keyOut").text("Length: " + $(this).val().length);
+      });
+    });
   </script>
 </body>
 </html>

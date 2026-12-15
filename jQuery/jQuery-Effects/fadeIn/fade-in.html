@@ -7,9 +7,16 @@
 </head>
 <body>
   <h2>jQuery fadeIn Effect</h2>
-  <button id="btn" type="button">Fade In</button><div id="box" style="display:none;padding:12px;background:#bfdbfe;">Visible Box</div>
+  <button id="btn" type="button">Fade In</button>
+  <div id="box" style="display: none; padding: 12px; background: #bfdbfe;">
+    Visible Box
+  </div>
   <script>
-    $(function () { $("#btn").click(function () { $("#box").fadeIn(400); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#box").fadeIn(400);
+      });
+    });
   </script>
 </body>
 </html>

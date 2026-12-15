@@ -7,9 +7,14 @@
 </head>
 <body>
   <h2>jQuery html() Method</h2>
-  <div id="target">Plain text</div><button id="btn" type="button">Set HTML</button>
+  <div id="target">Plain text</div>
+  <button id="btn" type="button">Set HTML</button>
   <script>
-    $(function () { $("#btn").click(function () { $("#target").html("<strong>Formatted HTML content</strong>"); }); });
+    $(function () {
+      $("#btn").click(function () {
+        $("#target").html("<strong>Formatted HTML content</strong>");
+      });
+    });
   </script>
 </body>
 </html>

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <courses>
-  <course code="CM401"><title>Java Programming</title><credits>4</credits></course>
-  <course code="CM402"><title>Web Technologies</title><credits>4</credits></course>
+  <course code="CM401">
+    <title>Java Programming</title>
+    <credits>4</credits>
+  </course>
+  <course code="CM402">
+    <title>Web Technologies</title>
+    <credits>4</credits>
+  </course>
 </courses>

@@ -9,7 +9,11 @@
   <h2>jQuery Window Resize Event</h2>
   <p id="winOut">Resize browser window to test.</p>
   <script>
-    $(function () { $(window).resize(function () { $("#winOut").text("Width: " + $(window).width()); }); });
+    $(function () {
+      $(window).resize(function () {
+        $("#winOut").text("Width: " + $(window).width());
+      });
+    });
   </script>
 </body>
 </html>
