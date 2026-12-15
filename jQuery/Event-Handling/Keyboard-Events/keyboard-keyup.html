@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Keyboard Event</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery Keyboard Event</h2>
+  <input id="keyInput" type="text" placeholder="Press any key"><p id="keyOut"></p>
+  <script>
+    $(function () { $("#keyInput").keyup(function () { $("#keyOut").text("Length: " + $(this).val().length); }); });
+  </script>
+</body>
+</html>

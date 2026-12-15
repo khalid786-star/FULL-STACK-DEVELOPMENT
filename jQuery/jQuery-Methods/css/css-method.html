@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery css() Method</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery css() Method</h2>
+  <p id="para">Style me with jQuery</p><button id="btn" type="button">Apply CSS</button>
+  <script>
+    $(function () { $("#btn").click(function () { $("#para").css({ color: "white", backgroundColor: "#1d4ed8", padding: "8px" }); }); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery fadeIn Effect</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery fadeIn Effect</h2>
+  <button id="btn" type="button">Fade In</button><div id="box" style="display:none;padding:12px;background:#bfdbfe;">Visible Box</div>
+  <script>
+    $(function () { $("#btn").click(function () { $("#box").fadeIn(400); }); });
+  </script>
+</body>
+</html>

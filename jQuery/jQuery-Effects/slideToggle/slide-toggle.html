@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery slideToggle Effect</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery slideToggle Effect</h2>
+  <button id="btn" type="button">Slide Toggle</button><div id="panel" style="padding:12px;background:#ddd6fe;">Sliding Panel</div>
+  <script>
+    $(function () { $("#btn").click(function () { $("#panel").slideToggle(); }); });
+  </script>
+</body>
+</html>

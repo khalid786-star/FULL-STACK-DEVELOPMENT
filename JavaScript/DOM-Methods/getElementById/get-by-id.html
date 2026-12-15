@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>getElementById Example</title>
+</head>
+<body>
+  <p id="statusText">Original text</p>
+  <button type="button" onclick="changeText()">Update</button>
+  <script>
+    function changeText() {
+      document.getElementById("statusText").textContent = "Updated via getElementById";
+    }
+  </script>
+</body>
+</html>
