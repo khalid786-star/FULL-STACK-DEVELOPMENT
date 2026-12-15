@@ -9,6 +9,8 @@ A combined Diploma CSE practical repository uniting complete topic-wise web tech
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square)
 
+**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run)
+
 ## Languages
 
 - HTML
@@ -39,10 +41,10 @@ A combined Diploma CSE practical repository uniting complete topic-wise web tech
 **XML** (`XML/`)
 - Structure, Rules, Namespaces & Records: all 5 topic folders populated alongside `BookDetails.xml` and `MultipleStudents.xml`
 
-**SQL, Java & Python Starters**
+**SQL, Java & Python Topic Folders**
 - SQL Joins (`SQL-RDBMS/Joins/enrollment_report.sql`)
-- Java Inheritance (`JAVA PROGRAMMING/05-Inheritance-and-Overriding/ShapeAreaDemo.java`)
-- Python Functions (`PYTHON DEVELOPMENT/03-Python-Functions/attendance_check.py`)
+- Java (`JAVA PROGRAMMING/` — starter practical: `JAVA PROGRAMMING/05-Inheritance-and-Overriding/ShapeAreaDemo.java`)
+- Python (`PYTHON DEVELOPMENT/` — starter practical: `PYTHON DEVELOPMENT/03-Python-Functions/attendance_check.py`)
 
 ## How to Run
 
