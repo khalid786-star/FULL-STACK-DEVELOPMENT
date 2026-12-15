@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Document Event</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery Document Event</h2>
+  <p id="docOut">Interact with page or scroll.</p>
+  <script>
+    $(document).ready(function () { $(document).click(function () { $("#docOut").text("Document clicked!"); }); });
+  </script>
+</body>
+</html>

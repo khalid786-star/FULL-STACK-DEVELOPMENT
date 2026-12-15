@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>getElementsByName Example</title>
+</head>
+<body>
+  <input type="radio" name="gender" value="Male"> Male
+  <input type="radio" name="gender" value="Female"> Female
+  <button type="button" onclick="countOptions()">Count Options</button>
+  <p id="out"></p>
+  <script>
+    function countOptions() {
+      const items = document.getElementsByName("gender");
+      document.getElementById("out").textContent = "Total choices: " + items.length;
+    }
+  </script>
+</body>
+</html>
