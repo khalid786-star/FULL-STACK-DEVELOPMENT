@@ -3,9 +3,9 @@ $n = 5;
 $fact = 1;
 
 for ($i = 1; $i <= $n; $i++) {
-    $fact *= $i;
+    $fact = $fact * $i;
 }
 
-echo "Factorial of $n = $fact
-";
+echo "Factorial of $n = $fact\n";
+// Output: Factorial of 5 = 120
 ?>
