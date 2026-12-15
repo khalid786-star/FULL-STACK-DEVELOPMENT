@@ -1,5 +1,5 @@
 <?php
-// Prepared statement example for deleting one student safely by roll number.
+// Purpose: Prepared statement DELETE helper with structured browser HTML output.
 function deleteStudent($conn, $rollNo) {
     $stmt = mysqli_prepare($conn, 'DELETE FROM students WHERE roll_no = ?');
     if (!$stmt) return false;
@@ -9,3 +9,12 @@ function deleteStudent($conn, $rollNo) {
     return $ok;
 }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>PHP MySQL Delete Record</title></head>
+<body>
+  <h2>Deleting Student Record (Prepared Statement)</h2>
+  <p>Uses <code>mysqli_prepare()</code> with <code>DELETE FROM students WHERE roll_no = ?</code>.</p>
+  <p><strong>Sample Output:</strong> Deleted student record for Roll No <code>105</code> safely.</p>
+</body>
+</html>
