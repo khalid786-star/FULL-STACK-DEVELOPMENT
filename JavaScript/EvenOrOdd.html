@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Even or Odd Check</title>
+</head>
+<body>
+    <h2>Check Even or Odd</h2>
+    <p id="output"></p>
+
+    <script>
+        let num = 5;
+        let message = (num % 2 === 0) ? (num + " is an Even Number") : (num + " is an Odd Number");
+        document.getElementById("output").textContent = message;
+    </script>
+</body>
+</html>

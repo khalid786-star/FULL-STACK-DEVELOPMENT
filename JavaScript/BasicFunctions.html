@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Basic Functions</title>
+</head>
+<body>
+    <h2>JavaScript Functions Practical</h2>
+    <p id="output"></p>
+
+    <script>
+        function square(x) {
+            return x * x;
+        }
+
+        function greetStudent(name) {
+            return "Welcome, " + name + "! Square of 6 is " + square(6) + ".";
+        }
+
+        document.getElementById("output").textContent = greetStudent("Diploma Student");
+    </script>
+</body>
+</html>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<records xmlns:stu="https://example.org/student" xmlns:crs="https://example.org/course">
-  <stu:item>
-    <stu:name>Asha</stu:name>
-    <crs:title>Database Management</crs:title>
-  </stu:item>
-</records>

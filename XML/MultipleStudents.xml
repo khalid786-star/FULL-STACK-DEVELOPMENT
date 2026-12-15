@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <name>Rahul</name>
+        <rollno>101</rollno>
+        <branch>CSE</branch>
+    </student>
+    <student>
+        <name>Arun</name>
+        <rollno>102</rollno>
+        <branch>CSE</branch>
+    </student>
+</students>

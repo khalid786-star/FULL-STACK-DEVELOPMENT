@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Fade and Slide</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        #notice {
+            width: 260px;
+            padding: 12px;
+            background-color: #e8f4fd;
+            border: 1px solid #2b6cb0;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>jQuery Fade and Slide Toggle</h2>
+    <button id="fadeBtn" type="button">Fade Toggle</button>
+    <button id="slideBtn" type="button">Slide Toggle</button>
+    <div id="notice">Diploma CSE Practical Notice Board</div>
+
+    <script>
+        $(document).ready(function () {
+            $("#fadeBtn").click(function () {
+                $("#notice").fadeToggle();
+            });
+            $("#slideBtn").click(function () {
+                $("#notice").slideToggle();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<department>
-  <!-- Every opened tag must be properly nested and closed -->
-  <name>Computer Science</name>
-  <year>2026</year>
-</department>
