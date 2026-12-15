@@ -1,26 +1,77 @@
-﻿# Full-Stack Development
+﻿# Full-Stack Development Practicals
 
-Combined reference repository bringing together frontend markup, backend scripting, database topics, and XML in one place (`HTML`, `CSS`, `JavaScript`, `jQuery`, `React.Js`, `Next.js`, `TypeScript`, `Node.js`, `Express.js`, `PHP`, `JAVA PROGRAMMING`, `PYTHON DEVELOPMENT`, `SQL-RDBMS`, `PostgreSQL`, `Mongodb`, `Web-Servers`, and `XML`).
+A combined Diploma CSE practical repository uniting core frontend pages, server-side scripts, XML records, and preserved language starters.
 
-## Verified Starter Files Currently in Repo
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square)
 
-- **JavaScript:** Main practicals (`HelloWorld.html`, `Addition.html`, `EvenOrOdd.html`, `Factorial.html`, `BasicFunctions.html`) plus preserved `JavaScript/JavaScript-Functions/grade-helper.js`.
-- **HTML / CSS / jQuery / XML:** Main practicals directly inside `HTML/`, `CSS/`, `jQuery/`, and `XML/` (`StudentDetails.xml`, `BookDetails.xml`, `MultipleStudents.xml`), plus preserved `XML/XML-Document-Structure/library-catalog.xml`.
-- **SQL:** `SQL-RDBMS/Joins/enrollment_report.sql` — Creates `courses` and `enrollments` tables and runs an `INNER JOIN` report.
-- **Python:** `PYTHON DEVELOPMENT/03-Python-Functions/attendance_check.py` — Calculates attendance percentage with zero-division handling.
-- **Java:** `JAVA PROGRAMMING/05-Inheritance-and-Overriding/ShapeAreaDemo.java` — Demonstrates inheritance and `@Override` in a `Rectangle` subclass.
-- **PHP:** Main practicals directly inside `PHP/` (`HelloWorld.php`, `Addition.php`, `EvenOrOdd.php`, `Factorial.php`, `BasicFunctions.php`) plus preserved `PHP/PHP-and-MySQL/db_connect.php`.
-- **XML:** Main XML record examples (`StudentDetails.xml`, `BookDetails.xml`, `MultipleStudents.xml`) plus `XML/XML-Document-Structure/library-catalog.xml`.
+## Languages
 
-## Quick Verification Commands
+- HTML
+- CSS
+- JavaScript
+- jQuery
+- PHP
+- XML
+- SQL, Java, and Python *(preserved starter files)*
 
-```bash
-node JavaScript/JavaScript-Functions/grade-helper.js
-python "PYTHON DEVELOPMENT/03-Python-Functions/attendance_check.py"
-javac "JAVA PROGRAMMING/05-Inheritance-and-Overriding/ShapeAreaDemo.java" && java -cp "JAVA PROGRAMMING/05-Inheritance-and-Overriding" ShapeAreaDemo
-```
+## Topics & Subtopics
 
-## Notes
+**HTML**
+- Hello World (`HTML/HelloWorld.html`)
+- Basic HTML Tags (`HTML/BasicHTMLTags.html`)
+- Links (`HTML/AnchorTag.html`)
+- Lists (`HTML/Lists.html`)
+- Tables (`HTML/Tables.html`)
+- Forms (`HTML/Forms.html`)
 
-- Simple Diploma CSE practical files live directly inside `HTML/`, `CSS/`, `JavaScript/`, `jQuery/`, `PHP/`, and `XML/`, while existing subfolders and starter files remain intact.
-- Protected and unrelated folders (`React.Js/`, `Next.js/`, `TypeScript/`, `Node.js/`, `Express.js/`, `JAVA PROGRAMMING/`, `PYTHON DEVELOPMENT/`, `SQL-RDBMS/`, `PostgreSQL/`, `Mongodb/`, `Web-Servers/`) remain untouched in their original state.
+**CSS**
+- Text Color (`CSS/TextColor.html`)
+- Background Color (`CSS/BackgroundColor.html`)
+- Borders (`CSS/Borders.html`)
+- Box Model (`CSS/SimpleBox.html`)
+- Selectors (`CSS/SelectorsDemo.html`)
+
+**JavaScript**
+- Hello World (`JavaScript/HelloWorld.html`)
+- Addition (`JavaScript/Addition.html`)
+- Even or Odd (`JavaScript/EvenOrOdd.html`)
+- Factorial (`JavaScript/Factorial.html`)
+- Functions (`JavaScript/BasicFunctions.html`, `JavaScript/JavaScript-Functions/grade-helper.js`)
+
+**jQuery**
+- Hide and Show (`jQuery/HideShow.html`)
+- Change Text (`jQuery/ChangeText.html`)
+- Change Color (`jQuery/ChangeColor.html`)
+- Fade and Slide (`jQuery/FadeSlideDemo.html`)
+
+**PHP**
+- Hello World (`PHP/HelloWorld.php`)
+- Addition (`PHP/Addition.php`)
+- Even or Odd (`PHP/EvenOrOdd.php`)
+- Factorial (`PHP/Factorial.php`)
+- Functions (`PHP/BasicFunctions.php`)
+- MySQL Connection Starter (`PHP/PHP-and-MySQL/db_connect.php`)
+
+**XML**
+- Student Details (`XML/StudentDetails.xml`)
+- Book Details (`XML/BookDetails.xml`)
+- Multiple Student Records (`XML/MultipleStudents.xml`)
+- Library Catalog (`XML/XML-Document-Structure/library-catalog.xml`)
+
+**SQL, Java & Python Starters**
+- SQL Joins (`SQL-RDBMS/Joins/enrollment_report.sql`)
+- Java Inheritance (`JAVA PROGRAMMING/05-Inheritance-and-Overriding/ShapeAreaDemo.java`)
+- Python Functions (`PYTHON DEVELOPMENT/03-Python-Functions/attendance_check.py`)
+
+## How to Run
+
+1. Clone or download the repository.
+2. Open the required topic folder.
+3. Open `.html` files in a web browser (internet required for jQuery CDN examples).
+4. Run `.php` programs using a locally installed PHP server and open the local URL.
+5. Open `.xml` files in a browser or XML editor, and run SQL, Java, or Python starter files with their respective local tools.
