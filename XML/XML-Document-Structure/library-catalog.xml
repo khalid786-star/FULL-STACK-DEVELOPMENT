@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <book id="B101">
+    <title>Database System Concepts</title>
+    <category>DBMS</category>
+  </book>
+  <book id="B102">
+    <title>HTML and CSS Design</title>
+    <category>Web Development</category>
+  </book>
+</library>
